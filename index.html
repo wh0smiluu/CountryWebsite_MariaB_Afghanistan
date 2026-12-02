@@ -1,44 +1,47 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
+<!-- WD Lesson 2.8: 
+     How can we use flexbox to create a web page layout? -->
 
 <!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
      https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/default.asp 
-     https://www.w3schools.com/css/css_howto.asp
+     https://www.w3schools.com/css/css3_flexbox.asp
 -->
 <html>
   <head>
-    <title>WD Lesson 2.6 Practical</title>
+    <title>WD Lesson 2.8A Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
-    <style>
-      /* Challenge 6: Using internal styling,  change the color of the web page.
-
-      /* Further challenges are located in style.css  */
-
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                       Provide an appropriate paragraph to the main container to match the topic of the web page.
-
-      */
-      
-    </style>
   </head>
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
-
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-
-    <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-
+    <script src="script.js"></script>
+    <!--Challenge 1: Give the <nav> below a class of container -->
+    <nav class="container">
+      <a href="">Home</a>
+      <a href="">Gallery</a>
+      <a href="">About</a>
+    </nav>
+    <!--Challenge 2: Give the <div> below with an id of "banner" a class of container, column and center -->
+    <div id="banner" class="container column center">
+      <h1>Secret of Web Development</h1>
+      <p>HTML, CSS, JavaScript</p>
     </div>
-
+    <!--Challenge 3: Give the <div> below with an id of "main" a class of container -->
+    <div id="main" class="container">
+      <!--Challenge 4: Give the <div> below with an id of "body" a class of container and column -->
+      <div id="body" class="container column center">
+        <img src="webicons.png" width="300px" style="margin:0 auto">
+        <p>Web development is the work involved in developing a Web site for the Internet (World Wide Web) or an intranet (a private network).[1] Web development can range from developing a simple single static page of plain text to complex Web-based Internet applications (Web apps), electronic businesses, and social network services. A more comprehensive list of tasks to which Web development commonly refers, may include Web engineering, Web design, Web content development, client liaison, client-side/server-side scripting, Web server and network security configuration, and e-commerce development.</p>
+        <a href="https://en.wikipedia.org/wiki/Web_development">Source</a>
+      </div>
+      <!--Challenge 5: Give the <div> below with an id of "links" a class of container and column -->
+      <div id="links" class="container column center">
+        <img src="webicons1.png" width="100px">
+        <img src="webicons2.png" width="100px">
+        <img src="webicons3.png" width="100px">
+      </div>
+    </div>
+    <!--Challenge 6: Give the <div> below with an id of "footer" a class of container -->
+    <div id="footer" class="container">
+      @Copyright 2020
+    </div>
   </body>
 </html>
